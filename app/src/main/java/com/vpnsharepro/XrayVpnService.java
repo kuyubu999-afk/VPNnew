@@ -71,7 +71,7 @@ public class XrayVpnService extends VpnService {
             JSONArray inbounds = config.optJSONArray("inbounds");
             if (inbounds == null) inbounds = new JSONArray();
             inbounds.put(new JSONObject().put("tag", "vpnshare-tun").put("protocol", "tun").put("port", 0)
-                    .put("settings", new JSONObject().put("name", "vpnshare0").put("MTU", 1500)));
+                    .put("settings", new JSONObject().put("name", "vpnshare0").put("mtu", 1500)));
 
             String listen = share ? "0.0.0.0" : "127.0.0.1";
             JSONArray accounts = new JSONArray().put(new JSONObject().put("user", "vpnshare").put("pass", password));
